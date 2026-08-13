@@ -1,0 +1,33 @@
+# ── Rust build output ────────────────────────────────────────
+/target/
+**/*.rs.bk
+
+# ── Environment & secrets ────────────────────────────────────
+.env
+.env.*
+!.env.example
+
+# ── User-uploaded media (runtime data, never commit) ─────────
+/uploads/
+/data/
+
+# ── Node / Python / build (guard against stray tooling) ──────
+node_modules/
+dist/
+build/
+.next/
+out/
+coverage/
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# ── Logs ─────────────────────────────────────────────────────
+*.log
+
+# ── Editor / OS ──────────────────────────────────────────────
+.vscode/
+.idea/
+.DS_Store
+*.local
